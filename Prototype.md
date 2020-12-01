@@ -18,7 +18,7 @@ We are providing an option to search based on any keyword as well as the locatio
 
 
 ## Summary Results:
-The results will be displayed in the same page in the form of cards. Each row will contain four cards and each card displays the icon, link to the details page and link to the company portal. As mentioned in the requirements, the page will remain at the same URL even when we refresh. Additionally, we are displaying a load icon until the results get fetched.
+The results will be displayed in the same page in the form of cards. Each row will contain four cards and each card displays the icon, link to the details page, link to the company portal and the location. As mentioned in the requirements, the page will remain at the same URL even when we refresh. Additionally, we are displaying a load icon until the results get fetched and a default icon for the jobs without the company logo.
 
 ## Details Results:
 The details page will give the detailed description about the job. It will show the details like the Icon, type of the job, how to apply. Additionally, the user will have an option to apply, tasks, requirements etc. Additionally it also has an option to apply for the job.
